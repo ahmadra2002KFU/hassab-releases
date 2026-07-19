@@ -1,6 +1,6 @@
 # Hassab — Windows Releases
 
-This repository hosts the official Windows desktop installer releases for [Hassab](https://hassab.ahmadgh.ovh) — a free electrical engineering calculator suite for Gulf & Saudi engineers.
+This repository hosts the official Windows desktop installer releases for [Hassab](https://hassab.netlify.app) — a free electrical engineering calculator suite for Gulf & Saudi engineers.
 
 ## Download
 
@@ -13,9 +13,10 @@ Always download the latest version from the [Releases](https://github.com/ahmadr
 
 ## About Hassab
 
-- 13 professional electrical calculators (SEC & IEC standards)
-- AI assistant powered by Google Gemini
+- 14 professional electrical calculators (SEC & IEC standards)
+- AI assistant with built-in offline mode
+- Full Arabic language support
 - Cable sizing, load scheduling, transformer sizing, solar calculators, and more
 - Free for all engineers
 
-Visit [hassab.ahmadgh.ovh](https://hassab.ahmadgh.ovh) to use the web version.
+Visit [hassab-app.netlify.app](https://hassab-app.netlify.app) to use the web version.
